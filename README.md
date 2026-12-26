@@ -61,3 +61,5 @@ To stop it, reload the page.
 ## Want to help?
 
 Making it look for the longest word would be a great first change. [Open an issue](https://github.com/dejesusbg/wordflow-bot/issues) or send a pull request.
+
+[MIT license](LICENSE)
